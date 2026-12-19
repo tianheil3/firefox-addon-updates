@@ -5,6 +5,10 @@
         {
           "version": "1.2.3",
           "update_link": "https://github.com/tianheil3/firefox-addon-updates/releases/download/v1.2.3/page-sync-helper-1.2.3.xpi"
+        },
+        {
+          "version": "1.2.4",
+          "update_link": "https://github.com/tianheil3/firefox-addon-updates/releases/download/v1.2.4/page-sync-helper-1.2.4.xpi"
         }
       ]
     }
